@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="result">
+        <div class="heading">
+            <h1>Quiz Results</h1>
+        </div>
+        <div class="score">
+            <p id="finalscore">score goes here</p>
+            <p >All the Best</p>
+        </div>
+    <div class="restart">
+        <button class="btn rebtn">Restart Quiz</button>
+    </div>
+    <script>
+    window.onload = function () {
+    const score = sessionStorage.getItem("score");
+    const total = 5; // or dynamically get from session if you saved it
+    document.getElementById("finalscore").innerText = `You scored ${score} out of ${total}`;
+  };
+</script>
+    <script src="script.js"></script>
+    </div>
+</body>
+</html>
